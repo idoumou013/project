@@ -1,7 +1,7 @@
 ## project
 
 <div align="centre">
-<table>
+<table align="centre">
 <tr>
 <th>nom</th>
 <th>type</th>
