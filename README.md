@@ -11,12 +11,13 @@
 <td>nom</td>
 <td>type</td>
 </th>
-<th>
+<tr>
 <td>style.css</td>
 <td>stylesheet</td>
-</th>
+</tr>
+<tr>
 <td>script.js</td>
 <td>script</td>
-</th>
+</tr>
 </table>
 </div>
