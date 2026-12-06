@@ -1,6 +1,6 @@
 ## project
 
-<div align="centre">
+<div align="left">
 <table align="centre">
 <tr>
 <th>nom</th>
