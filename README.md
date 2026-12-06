@@ -1,10 +1,5 @@
 ## project
-<style>
-    td {
-        border : 1px solid #999191;
-        color : #0000
-    }
-</style>
+
 <div align="centre">
 <table>
 <tr>
