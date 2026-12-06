@@ -7,10 +7,10 @@
 </style>
 <div align="cantre">
 <table>
-<th>
-<td>nom</td>
-<td>type</td>
-</th>
+<tr>
+<th>nom</th>
+<th>type</th>
+</tr>
 <tr>
 <td>style.css</td>
 <td>stylesheet</td>
